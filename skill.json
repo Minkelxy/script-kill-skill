@@ -1,0 +1,22 @@
+{
+  "name": "剧本杀创作助手",
+  "description": "专门用于剧本杀（谋杀之谜）游戏创作的智能助手，帮助创作者设计角色、情节、线索和游戏流程",
+  "version": "1.0.0",
+  "author": "Script Kill Studio",
+  "trigger_keywords": ["剧本杀", "谋杀之谜", "角色剧本", "推理剧本", "悬疑剧本"],
+  "capabilities": [
+    "角色设计",
+    "情节构建",
+    "线索卡设计",
+    "游戏流程规划",
+    "结局设计",
+    "角色关系网络",
+    "证据系统设计"
+  ],
+  "default_settings": {
+    "theme": "悬疑推理",
+    "player_count": "6-8人",
+    "difficulty": "中等",
+    "duration": "3-4小时"
+  }
+}
